@@ -76,7 +76,7 @@
 
   <ItemGroup>
     <PackageReference Include="CodeBrix.MarkupParse.MitLicenseForever" Version="1.0.248.1160" />
-    <PackageReference Include="CodeBrix.StyleSheetParse.MitLicenseForever" Version="1.0.248.1122" />
+    <PackageReference Include="CodeBrix.StyleSheetParse.MitLicenseForever" Version="1.0.340.435" />
     <PackageReference Include="CodeBrix.Platform.Fonts.Roboto.OflLicenseForever" Version="1.0.248.1219" />
     <PackageReference Include="CodeBrix.Platform.Fonts.Merriweather.OflLicenseForever" Version="1.0.248.1209" />
     <PackageReference Include="CodeBrix.Platform.Fonts.RobotoMono.OflLicenseForever" Version="1.0.248.1223" />
@@ -102,7 +102,7 @@
       consuming application to install. It shares CodeBrix.SvgParse with the rest of
       the family; the StyleSheetParse pin below matches the version that package brings.
     -->
-    <PackageReference Include="CodeBrix.Imaging.Drawing.NoSkia.ApacheLicenseForever" Version="1.0.285.659" />
+    <PackageReference Include="CodeBrix.Imaging.Drawing.NoSkia.ApacheLicenseForever" Version="1.0.341.130" />
   </ItemGroup>
 
   <ItemGroup>

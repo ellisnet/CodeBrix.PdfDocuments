@@ -76,7 +76,7 @@
 
   <ItemGroup>
     <PackageReference Include="CodeBrix.Compression.MitLicenseForever" Version="1.0.284.1022" />
-    <PackageReference Include="CodeBrix.Imaging.ApacheLicenseForever" Version="1.0.285.619" />
+    <PackageReference Include="CodeBrix.Imaging.ApacheLicenseForever" Version="1.0.340.453" />
   </ItemGroup>
 
   <ItemGroup>
